@@ -5,7 +5,7 @@ const router = express.Router();
 router.get('/', (req, res) => {
     res.json({
         soilMoisture: "40%",
-        temperature: "27°C",
+        temperature: "29°C",
         humidity: "60%",
         status: "Optimal"
     });
