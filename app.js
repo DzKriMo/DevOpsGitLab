@@ -9,6 +9,6 @@ app.use(express.json());
 app.use('/irrigation', irrigationRoutes);
 app.use('/sensors', sensorRoutes);
 
-app.listen(3000, () => {
-    console.log("Server running on port 3000");
+app.listen(3002, () => {
+    console.log("Server running on port 3002");
 });
